@@ -1,7 +1,5 @@
 Welcome to the shereclaims-platform wiki!
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Sure! Here's a clean and professional <strong>first page</strong> for your <strong><code inline="">shereclaims-platform</code> wiki</strong>, structured for clarity and collaboration:</p>
+
 <hr>
 <h2>🌸 Welcome to the <em>SheReclaims Platform</em> Wiki!</h2>
 <p>This wiki serves as the central hub for documenting everything related to the SheReclaims platform — from vision and development, to user onboarding, contribution guidelines, and community impact.</p>
