@@ -62,7 +62,7 @@ Section | Description
 <p>Website: <a href="https://shereclaims.life/">https://shereclaims.life</a></p>
 </li>
 <li>
-<p>Email: <a href="mailto:info@foiscience.africa">info@foiscience.africa</a></p>
+<p>Email: <a href="mailto:info@foiscience.africa">info@foiscience.co.za</a></p>
 </li>
 <li>
 <p>GitHub: <a href="https://github.com/FoiScience-Hub">@FoiScience-Hub</a></p>
